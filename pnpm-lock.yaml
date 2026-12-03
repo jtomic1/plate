@@ -316,6 +316,9 @@ importers:
       '@nestjs/terminus':
         specifier: 'catalog:'
         version: 12.2.0(@nestjs/common@12.6.3(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@12.6.3)(reflect-metadata@0.2.2)(rxjs@7.8.2)
+      '@plate/contracts':
+        specifier: workspace:*
+        version: link:../../packages/contracts
       '@plate/db':
         specifier: workspace:*
         version: link:../../packages/db
