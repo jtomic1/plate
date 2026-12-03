@@ -17,6 +17,7 @@
     "@nestjs/testing": "catalog:",
     "@plate/eslint-config": "workspace:*",
     "@plate/tsconfig": "workspace:*",
+    "@types/express": "catalog:",
     "@types/node": "catalog:",
     "eslint": "catalog:",
     "pino-pretty": "catalog:",
@@ -28,11 +29,14 @@
     "@nestjs/config": "catalog:",
     "@nestjs/core": "catalog:",
     "@nestjs/platform-express": "catalog:",
+    "@nestjs/terminus": "catalog:",
+    "@plate/db": "workspace:*",
     "nestjs-pino": "catalog:",
     "pino": "catalog:",
     "pino-http": "catalog:",
-    "zod": "catalog:",
     "reflect-metadata": "catalog:",
-    "rxjs": "catalog:"
+    "rxjs": "catalog:",
+    "zod": "catalog:",
+    "drizzle-orm": "catalog:"
   }
 }
