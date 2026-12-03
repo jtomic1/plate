@@ -9,7 +9,8 @@
     "start": "node --enable-source-maps --env-file-if-exists=../../.env dist/main.js",
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "openapi": "pnpm run build && node --env-file-if-exists=../../.env dist/openapi/export.js"
   },
   "devDependencies": {
     "@nestjs/cli": "catalog:",
@@ -29,6 +30,7 @@
     "@nestjs/config": "catalog:",
     "@nestjs/core": "catalog:",
     "@nestjs/platform-express": "catalog:",
+    "@nestjs/swagger": "catalog:",
     "@nestjs/terminus": "catalog:",
     "@plate/contracts": "workspace:*",
     "@plate/db": "workspace:*",
