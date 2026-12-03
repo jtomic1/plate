@@ -5,10 +5,20 @@ packages:
 allowBuilds:
   esbuild: false
   lefthook: false
+# Deprecated, merged into tsx; pulled in by drizzle-kit 0.31. Revisit with the Drizzle 1.0 upgrade (ADR 0004).
+allowedDeprecatedVersions:
+  '@esbuild-kit/core-utils': '3'
+  '@esbuild-kit/esm-loader': '2'
 catalog:
   '@commitlint/cli': ^21.2.4
   '@commitlint/config-conventional': ^21.2.4
   '@eslint/js': ^10.0.1
+  '@nestjs/cli': ^12.0.15
+  '@nestjs/common': ^12.6.3
+  '@nestjs/core': ^12.6.3
+  '@nestjs/platform-express': ^12.6.3
+  '@nestjs/schematics': ^12.0.17
+  '@nestjs/testing': ^12.6.3
   '@types/node': ^26.6.6
   '@types/pg': ^8.23.1
   drizzle-kit: ^0.31.11
@@ -20,8 +30,11 @@ catalog:
   lefthook: ^2.2.2
   pg: ^8.23.1
   prettier: ^3.9.10
+  reflect-metadata: ^0.2.2
+  rxjs: ^7.8.2
   tsx: ^4.23.15
   turbo: ^2.11.10
   typescript: ~6.0.3
   typescript-eslint: ^8.72.2
+  vitest: ^5.1.2
   zod: ^4.6.7
