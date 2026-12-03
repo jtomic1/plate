@@ -2,9 +2,9 @@ import { Module } from '@nestjs/common';
 import { ConfigModule, ConfigService } from '@nestjs/config';
 import { LoggerModule } from 'nestjs-pino';
 
-import { AppController } from './app.controller.js';
-import { AppService } from './app.service.js';
 import { type Env, envSchema } from './config/env.js';
+import { DatabaseModule } from './database/database.module.js';
+import { HealthModule } from './health/health.module.js';
 import { loggerParams } from './logging/logger.params.js';
 
 @Module({
@@ -19,8 +19,8 @@ import { loggerParams } from './logging/logger.params.js';
           LOG_LEVEL: config.get('LOG_LEVEL', { infer: true }),
         }),
     }),
+    DatabaseModule,
+    HealthModule,
   ],
-  controllers: [AppController],
-  providers: [AppService],
 })
 export class AppModule {}
