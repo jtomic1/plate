@@ -30,13 +30,14 @@
     "@nestjs/core": "catalog:",
     "@nestjs/platform-express": "catalog:",
     "@nestjs/terminus": "catalog:",
+    "@plate/contracts": "workspace:*",
     "@plate/db": "workspace:*",
+    "drizzle-orm": "catalog:",
     "nestjs-pino": "catalog:",
     "pino": "catalog:",
     "pino-http": "catalog:",
     "reflect-metadata": "catalog:",
     "rxjs": "catalog:",
-    "zod": "catalog:",
-    "drizzle-orm": "catalog:"
+    "zod": "catalog:"
   }
 }
