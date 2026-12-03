@@ -1,8 +1,8 @@
 import { z } from 'zod';
 
-export const HealthStatus = z.object({
-  status: z.enum(['ok', 'degraded', 'down']),
-  database: z.enum(['up', 'down']),
+export const healthStatusSchema = z.object({
+  status: z.enum(['ok', 'error', 'shutting_down']),
+  details: z.record(z.string(), z.enum(['up', 'down'])),
 });
 
-export type HealthStatus = z.infer<typeof HealthStatus>;
+export type HealthStatus = z.infer<typeof healthStatusSchema>;
